@@ -4,19 +4,14 @@ fn main() {
     println!("Digite o seu nome para ver suas notas:");
 
     let mut nome = String::new();
-    io::stdin()
-        .read_line(&mut nome)
-        .expect("Erro ao ler o nome");
-
+    io::stdin().read_line(&mut nome).unwrap();
     let nome = nome.trim();
 
     println!("\nOlá, {}! Qual matéria você quer consultar?", nome);
     println!("Opções: Matemática, Física, Química, Português, Biologia, Geografia, História");
 
     let mut escolha_disciplina = String::new();
-    io::stdin()
-        .read_line(&mut escolha_disciplina)
-        .expect("Erro ao ler a matéria");
+    io::stdin().read_line(&mut escolha_disciplina).unwrap();
 
     let escolha_disciplina = escolha_disciplina.trim();
 
